@@ -1,20 +1,20 @@
 {
-  "name": "ssf",
-  "package": "ssf",
-  "version": "1.0.0",
-  "title": "مكتبة ssf — مكتبة ssf للغة APL للغة APL",
-  "description": "مكتبة ssf للغة APL. كلمات عربية للغة APL تلف حزمة ssf.",
-  "entry": "ssf_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ssf"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ssf"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ssf"
+ "name": "ssf",
+ "package": "ssf",
+ "version": "1.0.0",
+ "title": "مكتبة ssf للغة APL",
+ "description": "مكتبة ssf للغة APL. كلمات عربية للغة APL تلف حزمة ssf.",
+ "entry": "ssf_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ssf"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ssf"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ssf"
 }
