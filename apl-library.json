@@ -3,7 +3,7 @@
  "package": "ssf",
  "version": "1.0.0",
  "title": "مكتبة ssf للغة APL",
- "description": "مكتبة ssf للغة APL. كلمات عربية للغة APL تلف حزمة ssf.",
+ "description": "تنسيق أرقام جداول البيانات بأسماء عربية: التواريخ والعملات.",
  "entry": "ssf_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
